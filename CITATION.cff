@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "閑窗醫談（京都大學藏寫本）轉錄 / Kansō idan: Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-03",
+  "repository-code": "https://github.com/poplolioi11/kanso-idan-kyoto-rb00001755",
+  "url": "https://github.com/poplolioi11/kanso-idan-kyoto-rb00001755",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "Medical Ethics",
+    "醫療倫理",
+    "Physical Examination",
+    "身體診察",
+    "Historical Case Records",
+    "歷史病例",
+    "Patient Care",
+    "病人照護",
+    "Medical Fees",
+    "診金",
+    "Poverty and Health",
+    "貧窮與照護",
+    "Edo Period",
+    "江戶時代",
+    "Classical Japanese",
+    "古典日語",
+    "Katakana",
+    "片假名",
+    "Manuscripts",
+    "寫本",
+    "IIIF",
+    "TEI XML",
+    "閑窗醫談",
+    "閑窓医談",
+    "池田晋",
+    "Kansō idan",
+    "Ikeda Mukei"
+  ],
+  "doi": "10.5281/zenodo.24765834"
+}
